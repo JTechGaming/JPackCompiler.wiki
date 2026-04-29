@@ -1,5 +1,4 @@
-<details>
-  <summary><b>JPack</b></summary>
+
   <ul>
     <li><a href="Home">Home</a></li>
     <li>
@@ -57,4 +56,3 @@
       </details>
     </li>
   </ul>
-</details>
