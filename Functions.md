@@ -22,7 +22,7 @@ Server::schedule(announceWinner(), 200);
 Server::executeAsAt("@a", "@e[tag=portal]", announceWinner());
 ```
 
-The arguments to the inner call are discarded — only the function path is used. The called function must be a zero-argument function or a wrapper that has the desired behaviour baked in.
+The arguments to the inner call are discarded only the function path is used. The called function must be a zero-argument function or a wrapper that has the desired behaviour baked in. Additionally, this system currently does not support inner calls that have a return value other than `void`.
 
 ### Implementation
 
