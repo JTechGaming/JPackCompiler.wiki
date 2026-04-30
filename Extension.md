@@ -1,5 +1,3 @@
-## VS Code extension
-
 A VS Code extension providing syntax highlighting for `.jpack` files is included in the `jpack-extension` directory.
 
 **Installing from the VSIX file**
