@@ -40,4 +40,11 @@ void increment(int& value) {
 
 scoreboards
 
+    int       32-bit signed integer, stored as a scoreboard objective
+    float     Fixed-point number scaled by 1000 (1.5 is stored as 1500)
+    double    Fixed-point number scaled by 1000000
+    bool      Integer scoreboard value, 0 or 1
+    string    NBT storage string
+
+
 Array reads generate a per-array helper function with a chain of scoreboard comparisons since Minecraft does not support dynamic NBT list indexing via the macro system.
