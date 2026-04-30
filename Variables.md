@@ -16,6 +16,18 @@ bool active = true;
 string name = "hello";
 ```
 
+### Arrays
+
+Integer arrays are backed by NBT list storage. The size must be a compile-time constant.
+
+```
+int scores[4] = {0, 0, 0, 0};
+int first = scores[0];
+scores[1] = 5;
+```
+
 ### Implementation
 
 scoreboards
+
+Array reads generate a per-array helper function with a chain of scoreboard comparisons since Minecraft does not support dynamic NBT list indexing via the macro system.
