@@ -37,3 +37,5 @@ void onTick() {
     }
 }
 ```
+
+The 20 tick delay before placing the jigsaw structure gives the destination dimension time to load after the player arrives. The darkness and levitation effects hide the generation from the player.
