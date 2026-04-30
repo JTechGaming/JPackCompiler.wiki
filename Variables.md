@@ -26,6 +26,16 @@ int first = scores[0];
 scores[1] = 5;
 ```
 
+### References
+
+Parameters can be passed by reference using `&`, similar to C++. A reference parameter uses the caller's scoreboard entry directly instead of copying.
+
+```
+void increment(int& value) {
+    value = value + 1;
+}
+```
+
 ### Implementation
 
 scoreboards
