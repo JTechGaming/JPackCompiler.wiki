@@ -1,1 +1,1 @@
-JPack is a custom language designed to compile to a minecraft datapack. This wiki will go over how to use the compiler, and act as the documentation for the JPack language.
+JPack is a custom language designed to compile to a minecraft datapack. This wiki will go over how to use the compiler, and act as the documentation for the JPack language and the standard library.
